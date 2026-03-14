@@ -1,0 +1,33 @@
+horizon,event,probability_pct
+1,drop > 2%,98.42
+1,drop > 5%,81.94
+1,drop > 10%,11.49
+1,rise > 2%,0.03
+1,rise > 5%,0.0
+1,rise > 10%,0.0
+1,within ±1%,0.58
+1,within ±2%,1.55
+5,drop > 2%,100.0
+5,drop > 5%,100.0
+5,drop > 10%,100.0
+5,rise > 2%,0.0
+5,rise > 5%,0.0
+5,rise > 10%,0.0
+5,within ±1%,0.0
+5,within ±2%,0.0
+10,drop > 2%,100.0
+10,drop > 5%,100.0
+10,drop > 10%,100.0
+10,rise > 2%,0.0
+10,rise > 5%,0.0
+10,rise > 10%,0.0
+10,within ±1%,0.0
+10,within ±2%,0.0
+30,drop > 2%,100.0
+30,drop > 5%,100.0
+30,drop > 10%,100.0
+30,rise > 2%,0.0
+30,rise > 5%,0.0
+30,rise > 10%,0.0
+30,within ±1%,0.0
+30,within ±2%,0.0

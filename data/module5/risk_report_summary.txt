@@ -1,0 +1,63 @@
+═══════════════════════════════════════════
+MODULE 5 — MONTE CARLO RISK ANALYSIS
+═══════════════════════════════════════════
+
+Current WTI Price: $96.4800
+Raw Model Predicted Return: -10.89%
+Adjusted Predicted Return (used in simulation): -7.41%
+Drift bounds (mean ± 3σ): [-7.41%, +7.77%]
+Note: Raw prediction exceeded ±3σ of recent daily returns and was capped for simulation stability.
+Raw GARCH Volatility: 0.0573
+Adjusted Volatility (used in simulation): 0.0253
+Note: GARCH estimate was capped at recent realized volatility (2.27x ratio exceeded 2.0x threshold)
+Simulations: 10,000 × 30 days
+
+VALUE AT RISK (Baseline)
+─────────────────────────
+Horizon  | VaR(95%)  | VaR(99%)
+1-day    |   11.04%  |   12.62%
+5-day    |   34.78%  |   37.07%
+10-day   |   51.42%  |   53.82%
+30-day   |   74.49%  |   76.54%
+
+EXPECTED SHORTFALL (CVaR)
+─────────────────────────
+Horizon  | CVaR(95%) | CVaR(99%)
+1-day    |   12.01%  |   13.41%
+5-day    |   36.16%  |   37.98%
+10-day   |   52.86%  |   54.91%
+30-day   |   75.71%  |   77.32%
+
+CONFIDENCE INTERVALS (95%)
+──────────────────────────
+Horizon  | Lower     | Median    | Upper
+1-day    | $85.10    | $89.55    | $94.09
+5-day    | $61.90    | $68.91    | $76.86
+10-day   | $45.78    | $53.14    | $61.80
+30-day   | $23.67    | $29.99    | $38.23
+
+EVENT PROBABILITIES (5-day)
+───────────────────────────
+P(drop > 5%):  100.00%
+P(drop > 10%): 100.00%
+P(rise > 5%):  0.00%
+P(within ±2%): 0.00%
+
+STRESS TEST SUMMARY (VaR 95%, 5-day)
+─────────────────────────────────────
+Baseline:         34.78%
+Volatility spike: 40.46%
+Crisis:           23.82%
+OPEC shock:       36.12%
+Recession:        13.19%
+Calm market:      31.88%
+
+ARTIFACTS SAVED
+───────────────
+CSVs:    data/module5/*.csv
+Plots:   data/module5/plots/*.png
+Summary: data/module5/risk_report_summary.txt
+DB:      predictions.confidence_interval_low/high updated
+
+Total time: 27.8 seconds
+═══════════════════════════════════════════

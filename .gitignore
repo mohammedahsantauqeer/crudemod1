@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+config/*.local.yaml
+config/*.secret.yaml
+
+# Streamlit local state
+.streamlit/secrets.toml
+
+# Logs
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / scratch files
+tmp_*.py
+*.tmp
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Large generated artifacts and local databases
+/data/*.db
+/data/*.sqlite
+/data/module3/*.joblib
+/data/module5/*.joblib
+/data/module3/plots/
+/data/module5/plots/
+
+# Optional generated CSV artifacts (uncomment if you don't want outputs tracked)
+# /data/module3/*.csv
+# /data/module5/*.csv

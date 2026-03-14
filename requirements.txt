@@ -1,0 +1,14 @@
+yfinance
+fredapi
+pandas
+numpy
+requests
+pyyaml
+python-dotenv
+pytest
+scikit-learn
+joblib
+matplotlib
+arch>=6.0
+torch>=2.0
+xgboost>=2.0
